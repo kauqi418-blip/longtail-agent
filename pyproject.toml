@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sol-longtail-sentinel"
+version = "0.1.0"
+description = "24/7 risk-scan and anomaly-alert agent for Solana long-tail memecoins and tokenized stocks (xStocks)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "requests>=2.31,<3",
+  "mcp>=1.0,<3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+longtail = "longtail_agent.cli:main"
+longtail-mcp = "longtail_agent.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
