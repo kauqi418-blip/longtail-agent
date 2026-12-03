@@ -147,6 +147,8 @@ An ~80s auto-recorded walkthrough with English voiceover (live CLI + MCP):
 
 [`docs/demo/longtail-agent-demo.mp4`](docs/demo/longtail-agent-demo.mp4)
 
+▶ **Watch on YouTube:** https://youtu.be/QuYcErdUxYQ
+
 ## Demo screenshots
 
 Captured against the **live CoinGecko Analyst API** (`x-cg-pro-api-key`) and the
